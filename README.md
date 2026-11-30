@@ -41,7 +41,7 @@
 ## 📂 Структура репозитория
 - `sql/` — SQL-запросы (проверка SRM, расчет конверсий, сегментация).
 - `credit_form_gen_data.py` — генератор данных.
-- `credit_form_analysis.py` — Z-тест и поиск Эффекта Симпсона.
+- `credit_form_ztest.py` — Z-тест и поиск Эффекта Симпсона.
 - `credit_form_ttest.py` — T-тест для времени.
 - `credit_form_ANOVA.py` — ANOVA и Post-hoc тест.
 - `credit_form_plots.py` — построение графиков.
