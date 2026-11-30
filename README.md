@@ -49,7 +49,7 @@
 
 ## 🚀 Как запустить проект
 1. Клонируйте репозиторий: 
-   `git clone https://github.com/kaprelow-dm/ab-test-credit-form.git`
+   `git clone https://github.com/kaprelow-dm/ab-tests.git`
 2. Перейдите в папку проекта и создайте виртуальное окружение:
    `python -m venv .venv`
 3. Активируйте окружение и установите зависимости:
