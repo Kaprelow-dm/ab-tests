@@ -52,11 +52,13 @@
    `git clone https://github.com/kaprelow-dm/ab-tests.git`
 2. Перейдите в папку проекта и создайте виртуальное окружение:
    `python -m venv .venv`
-3. Активируйте окружение и установите зависимости:
+3. Активируйте окружение
+   `.venv\Scripts\activate`
+5. Установите зависимости:
    `pip install -r requirements.txt`
-4. Сгенерируйте данные (с фиксированным seed):
+6. Сгенерируйте данные (seed зафиксирован):
    `python credit_form_gen_data.py`
-5. Запустите скрипты анализа по очереди:
+7. Запустите скрипты анализа по очереди:
    `python credit_form_analysis.py`
    `python credit_form_ttest.py`
    `python credit_form_ANOVA.py`
